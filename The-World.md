@@ -7,7 +7,9 @@ The game takes place in the great country of Nir. As you can see down below, the
 - Lake & Bay: the lake is at the north of the meadows and leads to the Southern Wall of the tower and to a bay with a dead-end. When you access the bay from the lake you’ll see a dead-end, but you can access to the bay from the Eastern Wall of the tower. 
 - Tower & Walls: The tower is a reference to the start of Zorc I, you can enter by inspecting the walls, maybe you’ll find something useful. 
 - Maze: no reason in particular for the creation of it, it’s made in purpose for trolling the player. It can be accessed by going Northwest or Northeast in the Western or Eastern Walls of the tower, respectively.
+
 # Clueless Game Map
 ![CL Game Map](https://github.com/SimonStoyanov/The_Shinning.Zork-Like_Game/blob/master/Images/Mapa%20Zork%20no%20clues.png)
+
 # Game Map
 ![Game Map](https://github.com/SimonStoyanov/The_Shinning.Zork-Like_Game/blob/master/Images/Game%20map.png)
