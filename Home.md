@@ -1,6 +1,6 @@
 # The Shinning: A Zork-Like Game
-* [The World](The Worsld)
-* Story
-* Commands
-* Items
-* NPCs
+* [The World](The World)
+* [Story](Story)
+* [Commands](Commands)
+* [Items](Items)
+* [NPCs](NPCs)
