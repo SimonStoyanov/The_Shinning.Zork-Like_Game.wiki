@@ -1,5 +1,5 @@
 # The Shinning: A Zork-Like Game
-* [The World](The World)
+1. [The World](The World)
 * [Story](Story)
 * [Commands](Commands)
 * [Items](Items)
