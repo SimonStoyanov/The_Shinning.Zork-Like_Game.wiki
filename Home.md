@@ -4,6 +4,6 @@
 3. [Commands](Commands)
 4. [Items](Items)
 5. [NPCs](NPCs)
-   5.1. Villians
-   * Neutral NPCs
+   * [Villians](Villians)
+   * [Neutral NPCs](Neutral NPCs)
    
