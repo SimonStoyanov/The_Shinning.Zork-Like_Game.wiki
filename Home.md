@@ -1,2 +1,6 @@
 # The Shinning: A Zork-Like Game
-*sdfsd
+* The World
+* Story
+* Commands
+* Items
+* NPCs
